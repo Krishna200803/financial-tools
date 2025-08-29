@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SIP Calculator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="logo">Finance Tools</a>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/sip">SIP Calculator</a>
+                <a href="/emi">EMI Calculator</a>
+            </div>
+        </div>
+    </nav>
+    
+    <h2>SIP Calculator</h2>
+
+<div class="sip-container">
+    <!-- Left Side: Form -->
+    <div class="sip-form">
+        <form method="post">
+            Monthly Investment: <input type="number" name="monthly" required><br>
+            Annual Interest Rate (%): <input type="number" step="0.01" name="rate" required><br>
+            Investment Duration (Years): <input type="number" name="years" required><br>
+            <button class="submit">Calculate</button>
+        </form>
+
+        {% if result %}
+        <p><strong>Total Investment: ₹{{ total_invested }}</strong></p>
+        <p><strong>Interest Earned: ₹{{ interest_earned|round(2) }}</strong></p>
+        <p><strong>Maturity Amount: ₹{{ result }}</strong></p>
+        {% endif %}
+    
+
+        <a href="/" class="back-btn">← Back</a>
+    </div>
+
+    <!-- Right Side: Chart -->
+    <div class="sip-chart">
+        {% if chart_url %}
+        <img src="{{ chart_url }}" alt="SIP Growth Chart" style="max-width:100%; height:auto;">
+        {% endif %}
+    </div>
+</div>
+    
+     <!-- Bottom Notes -->
+    <div class="sip-notes">
+        <h3>Notes:</h3>
+        <p>
+            Systematic Investment Plans (SIPs) help investors invest small amounts regularly 
+            and benefit from the power of compounding. Over time, even small investments 
+            can grow into a large corpus.
+        </p>
+        <p>
+            The pie chart above shows the difference between the total invested amount 
+            and the wealth generated through interest.
+        </p>
+    </div>
+</body>
+</html>

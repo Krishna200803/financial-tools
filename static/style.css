@@ -1,0 +1,221 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("background.png");
+    text-align: center;
+    padding: 30px;
+}
+
+/* Navbar Styling */
+.navbar {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #3498db;
+}
+
+
+h2 {
+    color: #FFFFFF; /* White color */
+    font-size: 2.5em; /* Larger font size */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Text shadow for readability */
+}
+
+.info-box {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    border-radius: 12px;
+    margin: 30px auto;
+    max-width: 700px;
+    text-align: left;
+    color: #ffffff;
+    line-height: 1.6;
+    font-size: 1.1em;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.info-box h2 {
+    color: #f1c40f;
+    margin-bottom: 15px;
+    text-align: center;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* SIP Layout */
+/* SIP Page Layout */
+.sip-container {
+    display: flex;
+    justify-content: space-between; /* Push left and right apart */
+    align-items: flex-start;
+    gap: 50px;
+    margin: 30px auto;
+    max-width: 1000px; /* Keeps layout centered */
+}
+
+.sip-form {
+    flex: 1;
+    max-width: 350px;
+    text-align: left; /* Align labels and inputs neatly */
+}
+
+.sip-chart {
+    flex: 1;
+    max-width: 750px;
+    text-align: center; /* Center chart image */
+}
+
+.sip-notes {
+    margin-top: 40px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    border-radius: 12px;
+    color: #ffffff;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+.sip-notes h3 {
+    color: #f1c40f;
+    margin-bottom: 10px;
+}
+
+form {
+    display: inline-block;
+    text-align: middle;
+     background: rgba(255, 255, 255, 0.5); /* White background at 50% opacity */
+    backdrop-filter: blur(10px);         /* This creates the blur effect */
+    -webkit-backdrop-filter: blur(10px); /* For Safari browser support */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Adds a subtle edge */
+    padding: 20px;
+    border-radius: 10px 5px;
+}
+
+input {
+    display: block;
+    background: rgba(255, 255, 255, 0.5); /* White background at 50% opacity */
+    backdrop-filter: blur(10px);         /* This creates the blur effect */
+    -webkit-backdrop-filter: blur(10px); /* For Safari browser support */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Adds a subtle edge */
+    margin: 10px ;
+    padding: 8px;
+    width: 90%;
+}
+
+button {
+    display: block;
+    margin: 20px ;
+    padding: 8px;
+    width: 90%;
+}
+
+p {
+    color: #FFFFFF;
+    font-size: 1.3em;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    margin-top: 25px;
+}
+
+
+
+
+.container a {
+    margin: 20px;
+    display: inline-block;
+    padding: 10px 20px;
+    background: #3498db;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+
+.back-btn {
+    display: inline-block;
+    margin: 15px auto;
+    padding: 6px 14px;
+    background: #3498db;
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #2980b9;
+}
+
+
+.emi-container {
+    display: flex;
+    justify-content: space-between; /* Push left and right apart */
+    align-items: flex-start;
+    gap: 50px;
+    margin: 30px auto;
+    max-width: 1000px; /* Keeps layout centered */
+}
+
+.emi-form {
+    flex: 1;
+    max-width: 350px;
+    text-align: left; /* Align labels and inputs neatly */
+}
+
+.emi-chart { 
+    flex: 1;
+    max-width: 750px;
+    text-align: center; /* Center chart image */
+}
+
+.emi-notes { 
+    margin-top: 40px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    border-radius: 12px;
+    color: #ffffff;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+.emi-notes h3 { 
+    color: #f1c40f;
+    margin-bottom: 10px;
+}
+
+.submit {
+    background: #3498db;
+    color: white;
+}
+
+.submit:hover {
+    background: #2980b9;
+}
