@@ -43,14 +43,14 @@ A financial tool built with Python and Flask that provides SIP &amp; EMI calcula
    http://127.0.0.1:5000/
 
 6. Screenshots :
+### Home page 
+![HOME] (https://github.com/user-attachments/assets/d499350b-acd1-403e-9217-f7f8eda350f6)
+
 ### SIP Calculator
-![SIP Calculator] (https://github.com/user-attachments/assets/d499350b-acd1-403e-9217-f7f8eda350f6)
+![SIP Calculator] (https://github.com/user-attachments/assets/3c40196a-e2e8-4a4b-8dfc-4141f8cff4c5)
 
 ### EMI Calculator
-![EMI Calculator] (https://github.com/user-attachments/assets/3c40196a-e2e8-4a4b-8dfc-4141f8cff4c5)
-
-### Pie Chart Representation
-![Pie Chart Result] (https://github.com/user-attachments/assets/c0f92869-cce9-485f-ab5f-a0e32fa28d80)
+![EMI Calculator] (https://github.com/user-attachments/assets/c0f92869-cce9-485f-ab5f-a0e32fa28d80)
 
 
 
