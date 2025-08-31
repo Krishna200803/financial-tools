@@ -7,7 +7,6 @@ A financial tool built with Python and Flask that provides SIP &amp; EMI calcula
 - Installation
 - Usage
 - Screenshots
-- License
 
 
 ## 🚀 Features
